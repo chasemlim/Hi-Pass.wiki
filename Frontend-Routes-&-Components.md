@@ -28,3 +28,12 @@
     - CommentsContainer
 - /upload
     - SongForm
+
+## Summary
+
+- /login
+- /signup
+- /upload (Track Create Page)
+- /stream (User Home Landing Page)
+- /:username (User Home Page)
+- /:username/:title (Track Show Page)
