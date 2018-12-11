@@ -21,7 +21,7 @@
 - /:username
     - ProfileIndex
         - SongIndexItem
-- /:username/:title
+- /songs/:id
     - SongShow
     - SongIndexItem
     - CommentsFrom
@@ -36,4 +36,4 @@
 - /upload (Track Create Page)
 - /stream (User Home Landing Page)
 - /:username (User Home Page)
-- /:username/:title (Track Show Page)
+- /songs/:id (Track Show Page)
