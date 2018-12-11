@@ -4,12 +4,20 @@
 | Column Name | Data Type | Details |
 | -----| ---- | ---------|
 | `id` | integer | not null, primary key |
-| `username` | string | not null, indexed |
+| `username` | string | not null, indexed, unique |
 | `email` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+-----------------------------------------------------------
+- index on username, unique: true
+- index on email, unique: true
+- index on session_token, unique: true
+- users can have many songs (songs they upload)
+- users can have many listens (songs they listen to)
+- users can have many comments (comments they make)
+-----------------------------------------------------------
 
 ## Songs
 | Column Name | Data Type | Details |
@@ -21,6 +29,13 @@
 | `genre`| string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+-----------------------------------------------------------
+- index on title, artist, user_id, genre
+- a song has many listens
+- a song has many comments
+- a song belongs to a user
+- has total listens through listens
+-----------------------------------------------------------
 
 ## Listens
 | Column Name | Data Type | Details |
@@ -31,6 +46,11 @@
 | `count` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+-----------------------------------------------------------
+- index on song_id, user_id
+- a listen belongs to a song
+- a listen belongs to a user
+-----------------------------------------------------------
 
 ## Comments
 | Column Name | Data Type | Details |
@@ -41,3 +61,7 @@
 | `song_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+-----------------------------------------------------------
+- index on user_id, song_id
+- a comment belongs to a song
+- a comment belongs to a user
