@@ -39,9 +39,12 @@ Hi-Pass, inspired by SoundCloud, is an online audio distribution and music shari
   - User page styling
   - Bug-free use and smooth user experience
 
+**7. Production README (12/21/2018 - 0.5 days)**
+
 Bonus:
-**7. Waveforms**
 
-**8. Playlists**
+**8. Waveforms**
 
-**9. Likes**
+**9. Playlists**
+
+**10. Likes**
