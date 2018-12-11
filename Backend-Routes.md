@@ -10,7 +10,6 @@
 - `DELETE /api/session` - log out
 
 ### users
-- `GET /api/users` - returns user information for show and search
 - `GET /api/users/:user_id` - user show
 - `POST /api/users` - sign up
 
