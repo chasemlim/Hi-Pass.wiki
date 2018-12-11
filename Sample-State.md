@@ -7,11 +7,7 @@
             1: {
                 id: 1,
                 username: 'test',
-                email: 'test@gmail.com',
-                songIds: [1, 3, 5],
-                commentIds: [5, 6, 8, 9],
-                likedSongIds: [2, 6] // extra
-                // Do I include password_digest/session_token?
+                email: 'test@gmail.com'
             }
             ...
         },
@@ -21,9 +17,7 @@
                 title: 'My First Song',
                 artist: 'Michael Jackson',
                 user_id: 1,
-                genre: 'Pop',
-                commenterIds: [1, 2],
-                likerIds: [2] // extra
+                genre: 'Pop'
             }
             ...
         },
@@ -44,14 +38,6 @@
             }
             ...
         },
-        likes: { // extra
-            1: {
-                id: 1,
-                user_id: 2,
-                song_id: 1
-            }
-            ...
-        }
     },
     ui: {
         loading: true/false,
