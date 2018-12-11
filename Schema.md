@@ -28,6 +28,7 @@
 | id | integer | not null, primary key |
 | song_id | integer | not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
+| count | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
