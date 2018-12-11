@@ -6,27 +6,31 @@
         - `NavBar`
         - `MainPage`
         - `AudioPlayer`
+
 ## Home
 - `/`
     - `SongIndex`
+        - `SongIndexItem`
 
 ## Login/Sign Up
 - `/login`
     - `SessionForm`
 - `/signup`
     - `SessionForm`
-## Home
-- `/stream`
-    - `SongIndex`
-        - `SongIndexItem`
+
+## User Page
 - `/:username`
     - `ProfileIndex`
         - `SongIndexItem`
+
+## Song Page
 - `/songs/:id`
     - `SongShow`
     - `SongIndexItem`
     - `CommentsFrom`
     - `CommentsContainer`
+
+## Song Upload Page
 - `/upload`
     - `SongForm`
 
