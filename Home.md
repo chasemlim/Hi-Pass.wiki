@@ -1,6 +1,6 @@
-Welcome to the Hi-Pass wiki!
+# Welcome to the Hi-Pass wiki!
 
-# Hi-Pass Proposal
+[Hi-Pass Live] - Currently under development, please wait for live demo!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
