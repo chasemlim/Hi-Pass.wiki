@@ -1,6 +1,6 @@
 # Schema
 
-## Users
+## `users`
 | Column Name | Data Type | Details |
 | -----| ---- | ---------|
 | `id` | integer | not null, primary key |
@@ -19,7 +19,7 @@
 - users can have many comments (comments they make)
 -----------------------------------------------------------
 
-## Songs
+## `songs`
 | Column Name | Data Type | Details |
 | -----| ---- | ---------|
 | `id` | integer | not null, primary key |
@@ -37,7 +37,7 @@
 - has total listens through listens
 -----------------------------------------------------------
 
-## Listens
+## `listens`
 | Column Name | Data Type | Details |
 | -----| ---- | ---------|
 | `id` | integer | not null, primary key |
@@ -52,7 +52,7 @@
 - a listen belongs to a user
 -----------------------------------------------------------
 
-## Comments
+## `comments`
 | Column Name | Data Type | Details |
 | -----| ---- | ---------|
 | `id` | integer | not null, primary key |
