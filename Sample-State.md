@@ -40,7 +40,8 @@
         },
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: null/'login'/'signup'
     },
     errors: {
         login: ["incorrect credentials"],
