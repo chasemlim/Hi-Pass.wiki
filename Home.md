@@ -1,6 +1,6 @@
 # Welcome to the Hi-Pass wiki!
 
-[Hi-Pass Live](https://hi-pass.herokuapp.com/) - Currently under development, please wait for live demo!
+[Hi-Pass Live](https://hi-pass.herokuapp.com/) - Site is now live, please understand that it is a work in progress!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
