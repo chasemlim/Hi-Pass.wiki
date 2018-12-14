@@ -27,6 +27,7 @@
 | `artist` | string | not null, indexed |
 | `user_id` | integer | not null, indexed, foreign key |
 | `genre`| string | not null, indexed |
+| `description` | text ||
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 -----------------------------------------------------------
